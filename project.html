@@ -1,73 +1,11 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The project: DipLearning</title>
-<meta name="description" content="Why we started DipLearning, what works so far, how it compares with other apps, and what we don't know yet.">
-<meta name="theme-color" content="#A9DEF7">
-<link rel="icon" href="img/face.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/grandstander-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-</head>
-<body class="paper">
-<a class="skip" href="#what">Skip to the text</a>
-<header class="top"><a class="logo" href="./"><img src="img/face.svg" alt="" width="44" height="44">DipLearning</a><nav><a href="project.html" aria-current="page">The project</a><a href="play.html">Try the app</a></nav></header>
-<main>
-<div class="banner"><h1>The project behind Dip</h1><p>Why we started, what works, and what comes next.</p><i class="strip trees"></i><i class="strip bank"></i><div class="water"><i class="crest"></i></div><div class="dip" role="img" aria-label="Dip, a blue river dolphin"><div class="body"><img src="img/d-body.svg" alt=""><img src="img/d-th-round.svg" alt=""><img src="img/d-eye.svg" alt="" class="eye"><img src="img/d-happy.svg" alt="" class="happy"><img src="img/d-shut.svg" alt="" class="mouth"><img src="img/d-open.svg" alt="" class="laugh"><img src="img/d-arm.svg" alt="" class="arm"></div></div><i class="crest front"></i></div>
-<div class="read">
-<section id="what"><h2>What DipLearning is</h2><div>
-<p>DipLearning is a child-friendly learning app for children in Myanmar, from Pre-K to Grade 3. A river dolphin called Dip teaches English, maths and Burmese.</p>
-<p>Children follow a river. Along the way they learn something new, practise it and play with it. The words are in English and Burmese, so parents can help.</p>
-</div></section>
-<section id="why"><h2>Why we started</h2><div>
-<p class="quote">I believe a child shouldn't fall behind because of where they were born.</p>
-<p>In 2019, 89.5% of 10-year-olds in Myanmar could not read and understand a simple text, by World Bank estimates. By age 7 or 8, children from the richest families were already ahead. <a href="#sources">Source 1</a></p>
-<p>But most families in Yangon already have a phone: about 94% of households in 2019. <a href="#sources">Source 2</a>. So that is where we start.</p>
-</div></section>
-<section id="today"><h2>What works so far</h2><div>
-<p>DipLearning is ready to try. <a href="play.html">Play it in your browser</a>. There is an iPhone version too, but it is not in the App Store yet.</p>
-<ul class="list"><li>Lessons from Pre-K to Grade 3, along 102 rivers.</li><li>Letters and numbers to trace.</li><li>Thirteen short story books.</li><li>A page for parents.</li><li>All in 6 MB, and it works offline.</li></ul>
-<div class="pair"><img src="img/app-river.webp" width="640" height="1385" loading="lazy" alt="The river map, with the dolphin under a house on stilts"><img src="img/app-dip.webp" width="640" height="1385" loading="lazy" alt="The screen where a child dresses the dolphin with gems"></div>
-</div></section>
-<section id="others" class="wide"><h2>How we compare with other apps</h2><div>
-<p>We looked at six learning apps that families can already download. The details come from their store pages on 25 December 2026. We have not tested the apps ourselves.</p>
-<div class="scroll-x" tabindex="0" role="region" aria-label="DipLearning compared with six other learning apps"><table class="versus"><thead><tr><th scope="col">App</th><th scope="col">English</th><th scope="col">Maths</th><th scope="col">Burmese</th><th scope="col">Works offline</th><th scope="col">Adverts</th><th scope="col">Size on iPhone</th><th scope="col">Android downloads</th></tr></thead><tbody><tr class="us"><th scope="row">DipLearning<small>Our prototype, Pre-K to Grade 3</small></th><td><span class="mk yes">Yes</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk yes">None</span></td><td>6 MB</td><td>Not released</td></tr>
-<tr><th scope="row"><a href="https://play.google.com/store/apps/details?id=com.threesixtyed.gradeoneenglish">360ed</a><small>Three English apps, Grades 1 to 3</small></th><td><span class="mk yes">Yes</span></td><td><span class="mk no">No</span></td><td><span class="mk no">No</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk yes">None (Grade 1)</span></td><td>201 to 334 MB for each grade</td><td>100,000+ (Grade 1)</td></tr>
-<tr><th scope="row"><a href="https://play.google.com/store/apps/details?id=com.myanmarschoolapp">Myanmar School</a><small>School textbooks, KG to Grade 11</small></th><td colspan="3"><span class="mk half">School textbooks, with video lessons for KG and recorded lessons for Grades 1 to 4. The listing does not name the subjects.</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk no">Has adverts</span></td><td>39 MB, before textbooks</td><td>100,000+</td></tr>
-<tr><th scope="row"><a href="https://play.google.com/store/apps/details?id=com.sfu.waso_learn">Waso Learn</a><small>School lessons, KG to Grade 12</small></th><td colspan="3"><span class="mk half">Lessons that support the school curriculum. The listing does not name the subjects.</span></td><td><span class="mk half">Downloaded videos</span></td><td>Not stated</td><td>89 MB, before lessons</td><td>500,000+</td></tr>
-<tr><th scope="row"><a href="https://play.google.com/store/apps/details?id=com.banuchanderjj.tracer.burmese">Learn Myanmar Alphabet Writing</a><small>Tracing, for young children</small></th><td><span class="mk no">No</span></td><td><span class="mk half">Writing numbers</span></td><td><span class="mk half">Letters</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk no">Has adverts</span></td><td>Not found</td><td>100,000+</td></tr>
-<tr><th scope="row"><a href="https://apps.apple.com/us/app/id1378467217">Khan Academy Kids</a><small>Ages 2 to 8</small></th><td><span class="mk yes">Yes</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk no">No</span></td><td><span class="mk half">Downloaded parts</span></td><td><span class="mk yes">None</span></td><td>213 MB</td><td>10 million+</td></tr>
-<tr><th scope="row"><a href="https://play.google.com/store/apps/details?id=com.duolingo">Duolingo</a><small>Language courses, for all ages</small></th><td><span class="mk half">Not from Burmese</span></td><td><span class="mk yes">Yes</span></td><td><span class="mk no">No</span></td><td>Not stated</td><td><span class="mk no">Has adverts</span></td><td>490 MB</td><td>1 billion+</td></tr></tbody></table></div>
-<div class="two"><div><h3>What we do differently</h3><p>We found no other app here that teaches early English, maths and Burmese together, in both languages. There may be one we missed. At 6 MB, ours is also the smallest size we found.</p></div>
-<div><h3>Where they are ahead of us</h3><p>They are all released, with at least 100,000 Android downloads each. We have none yet. 360ed also follows the Myanmar school textbooks, and we have not checked ours against them.</p></div></div>
-</div></section>
-<section id="standards"><h2>How we checked the lessons</h2><div>
-<p>We compared our lessons with published standards, skill by skill, with help from AI. The app is not certified, and these organisations have not checked it.</p>
-<div class="scroll-x" tabindex="0" role="region" aria-label="Skills compared with each standard"><table><caption>How many skills from each standard we cover, December 2026. We added more lessons after counting English and Burmese, so those numbers are a bit old.</caption><thead><tr><th scope="col">Lessons</th><th scope="col">Standard</th><th scope="col">Taught</th><th scope="col">Partly</th><th scope="col">Not yet</th></tr></thead><tbody><tr><th scope="row">Pre-K maths</th><td>Head Start</td><td>3</td><td>7</td><td>0</td></tr><tr><th scope="row">KG maths</th><td>Head Start</td><td>6</td><td>4</td><td>0</td></tr><tr><th scope="row">Grade 1 maths</th><td>UNESCO</td><td>11</td><td>4</td><td>0</td></tr><tr><th scope="row">Grade 2 maths</th><td>UNESCO</td><td>17</td><td>4</td><td>1</td></tr><tr><th scope="row">Grade 3 maths</th><td>UNESCO</td><td>15</td><td>8</td><td>1</td></tr><tr><th scope="row">Burmese, Pre-K and KG</th><td>Head Start</td><td>1</td><td>4</td><td>8</td></tr><tr><th scope="row">Burmese, Grades 1 to 3</th><td>UNESCO</td><td>2</td><td>2</td><td>3</td></tr><tr><th scope="row">English, all grades</th><td>CEFR Pre-A1</td><td>3</td><td>10</td><td>24</td></tr></tbody></table></div>
-<p>"Taught" means there is a lesson and questions on it, not that children have learned it. English and Burmese have the biggest gaps: conversation, listening to stories and free writing.</p>
-</div></section>
-<section id="not-yet"><h2>What we don't know yet</h2><div>
-<p>These are our next steps. We have not started them yet.</p>
-<div class="scroll-x" tabindex="0" role="region" aria-label="What we don't know yet, and how we plan to find out"><table class="gaps"><thead><tr><th scope="col">The question</th><th scope="col">How we'll find out</th></tr></thead><tbody><tr><td>Does it help children learn? No child has tested it yet.</td><td>Try it with families, with a short quiz before and after.</td></tr><tr><td>Is the Burmese right? No fluent reader has checked it.</td><td>Ask a fluent reader to check every line.</td></tr><tr><td>Does it match what schools teach?</td><td>Compare it with the Myanmar textbooks.</td></tr><tr><td>Will it work on the phones people have?</td><td>Make an Android version and test it on older phones.</td></tr><tr><td>Do children like the voices? They are made by AI for now.</td><td>Ask them, then record real people.</td></tr><tr><td>Will anyone pay for it?</td><td>Ask preschools, tutoring centres and charities before we set a price.</td></tr></tbody></table></div>
-</div></section>
-<section id="paying"><h2>How we'll pay for it</h2><div>
-<p>Free for families. Preschools, tutoring centres and charities would pay a yearly fee for a version with a class page, and that covers the cost for everyone else.</p>
-<p>This is the plan. The class page is not built, there is no price, and nobody has agreed to pay yet.</p>
-</div></section>
-<section id="privacy"><h2>What we save about your child</h2><div>
-<p>Play as a guest and everything stays on your phone. Sign in with an email to use another phone too.</p>
-<p>If you sign in, we save your email, the picture each child picks, their grade and their progress. We never ask for a child's name, age, photo or school. Speaking practice on iPhone is checked on the phone, and the voice is never saved or sent. No adverts, no tracking.</p>
-</div></section>
-<section id="sources"><h2>Sources</h2><div><ol class="src">
-<li>1. World Bank, Educational Access and Learning Outcomes in Myanmar, 2025, pages 10, 25 and 63. <a href="https://documents1.worldbank.org/curated/en/099020326051018820/pdf/P507826-9540c7f1-cbab-4e17-93fe-cf138e708672.pdf">Read the report</a></li>
-<li>2. Household phone ownership in Yangon, 2019 (94.4%). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10745169/">Read the study</a></li>
-<li>3. UNESCO Institute for Statistics, Global Proficiency Framework for Mathematics, 2020. <a href="https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/02/Global-Proficiency-Framework-Math.pdf">Read the framework</a></li>
-<li>4. U.S. Head Start, Early Learning Outcomes Framework, 2015. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf">Read the framework</a></li>
-<li>5. Council of Europe, CEFR descriptors for learners aged 7 to 10, 2018. <a href="https://logos.edu.iwate-u.ac.jp/jhoffice/wp-content/uploads/sites/6/2019/04/COLLATED-REPRESENTATIVE-SAMPLES-DESCRIPTORS-YOUNG-LEARNERS-VOLUME-1-AGES-7-10-2018-Just-A1.pdf">Read a university copy</a></li>
-<li>6. Other apps: their Google Play and App Store pages, linked in the table, read on 25 December 2026. App sizes come from the App Store. 360ed sizes: <a href="https://apps.apple.com/us/app/id1477047709">Grade 1</a>, <a href="https://apps.apple.com/us/app/id6736531587">Grade 2</a> and <a href="https://apps.apple.com/us/app/id6705131622">Grade 3</a>. Duolingo has no course in Burmese, or for people who speak Burmese, in <a href="https://www.duolingo.com/api/1/courses/list">its own list of courses</a>.</li>
-</ol></div></section>
-</div></main>
-<footer class="foot"><p>Dip in. Swim far. <a href="./">Back to the river</a></p></footer>
-</body>
+<meta name="viewport" content="width=device-width">
+<title>DipLearning has moved</title>
+<link rel="canonical" href="https://diplearning.github.io/project.html">
+<meta http-equiv="refresh" content="1;url=https://diplearning.github.io/project.html">
+<script>location.replace("https://diplearning.github.io/project.html" + location.hash)</script>
+<body style="font:20px/1.5 system-ui,sans-serif;padding:40px;color:#2A3B57">
+<p>DipLearning has moved to <a href="https://diplearning.github.io/project.html">diplearning.github.io</a>.</p>
 </html>

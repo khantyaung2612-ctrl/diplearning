@@ -1,5 +1,3 @@
 # DipLearning
 
-Dip in. Swim far.
-
-The website of DipLearning: https://khantyaung2612-ctrl.github.io/diplearning/
+The website has moved to https://diplearning.github.io/
